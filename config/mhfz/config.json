@@ -2,6 +2,10 @@
   "version": "mhfz",
   "game": "Monster Hunter Frontier ZZ (PC x86, mhfo.dll)",
   "arch": "x86",
+  "compiler": "MSVC 2010 (Linker 10.0)",
+  "packed_dll_size": 11534336,
+  "packed_dll_sha256": "6598c9f800b275cfc4e832995103ab4b4dba9c7c2ca6112f20f870bf35a1afa9",
+  "packed_note": "On-disk mhfo.dll is packed (blanked section names + .adata section). Dump the unpacked runtime image to orig/mhfz/mhfo_unpacked.dll and run --discover.",
   "pe_sha256": null,
   "sections": {},
   "progress_categories": [
