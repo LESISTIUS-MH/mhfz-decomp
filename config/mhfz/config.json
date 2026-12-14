@@ -1,0 +1,12 @@
+{
+  "version": "mhfz",
+  "game": "Monster Hunter Frontier ZZ (PC x86, mhfo.dll)",
+  "arch": "x86",
+  "pe_sha256": null,
+  "sections": {},
+  "progress_categories": [
+    { "id": "game", "name": "Game (mhfo.dll)" },
+    { "id": "crt", "name": "MSVC CRT" }
+  ],
+  "units": []
+}
